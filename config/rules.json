@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://YOUR-DOMAIN.com/sitemap.xml",
-  "publicBaseUrl": "https://nibsirahsieu.github.io/webflow-sitemap-builder",
+  "publicBaseUrl": "https://dian-icetubs.github.io/icetubs-sitemap",
   "defaultLocale": "en",
   "locales": ["nl", "en-us", "en-gb", "de", "es", "fr", "pt"],
   "exclude": ["^thank-you", "^dev/"],
