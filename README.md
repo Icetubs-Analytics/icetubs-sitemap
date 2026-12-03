@@ -32,7 +32,7 @@ Buat repositori baru (misalnya `icetubs-sitemap`) lalu unggah isi folder ini. Gu
 Ganti `sourceUrl` dengan sitemap Webflow Anda (`https://DOMAIN-ANDA/sitemap.xml`), dan `publicBaseUrl` dengan alamat Pages Anda, tanpa garis miring di akhir:
 
 ```json
-"publicBaseUrl": "https://dian-icetubs.github.io/icetubs-sitemap"
+"publicBaseUrl": "https://icetubs-analytics.github.io/icetubs-sitemap"
 ```
 
 Selama masih berisi `YOUR-`, script menolak berjalan agar tidak menerbitkan index dengan alamat salah.
@@ -41,7 +41,7 @@ Selama masih berisi `YOUR-`, script menolak berjalan agar tidak menerbitkan inde
 Settings → Pages → *Build and deployment* → Source: **Deploy from a branch** → Branch: `main`, folder `/docs`.
 
 ### 4. Jalankan workflow pertama kali
-Tab **Actions** → *Build sitemap* → **Run workflow**. Setelah selesai, buka `https://dian-icetubs.github.io/icetubs-sitemap/sitemap-index.xml` dan pastikan terbaca.
+Tab **Actions** → *Build sitemap* → **Run workflow**. Setelah selesai, buka `https://icetubs-analytics.github.io/icetubs-sitemap/sitemap-index.xml` dan pastikan terbaca.
 
 Jika workflow gagal saat push, periksa Settings → Actions → General → *Workflow permissions* dan pilih **Read and write permissions**.
 
@@ -55,7 +55,7 @@ Site settings → SEO → Indexing:
 User-agent: *
 Allow: /
 
-Sitemap: https://dian-icetubs.github.io/icetubs-sitemap/sitemap-index.xml
+Sitemap: https://icetubs-analytics.github.io/icetubs-sitemap/sitemap-index.xml
 ```
 
 3. Hapus tujuh baris `Sitemap:` per bahasa (`/en-us/sitemap.xml`, dst.) karena semuanya 404.

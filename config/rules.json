@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://YOUR-DOMAIN.com/sitemap.xml",
-  "publicBaseUrl": "https://dian-icetubs.github.io/icetubs-sitemap",
+  "publicBaseUrl": "https://icetubs-analytics.github.io/icetubs-sitemap",
   "defaultLocale": "en",
   "locales": ["nl", "en-us", "en-gb", "de", "es", "fr", "pt"],
   "exclude": ["^thank-you", "^dev/"],
