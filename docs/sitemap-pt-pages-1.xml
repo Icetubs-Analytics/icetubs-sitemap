@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://icetubs.com/pt</loc>
-    <lastmod>2026-12-04T16:02:29.970Z</lastmod>
+    <lastmod>2026-12-07T16:46:02.619Z</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://icetubs.com/nl"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://icetubs.com/en-us"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://icetubs.com/en-gb"/>
@@ -207,6 +207,19 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://icetubs.com/pt/invest"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://icetubs.com/invest"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://icetubs.com/invest"/>
+  </url>
+  <url>
+    <loc>https://icetubs.com/pt/landing/contrast-therapy-ritual</loc>
+    <lastmod>2026-12-07T16:43:30.193Z</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://icetubs.com/nl/landing/contrast-therapy-ritual"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://icetubs.com/en-us/landing/contrast-therapy-ritual"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://icetubs.com/en-gb/landing/contrast-therapy-ritual"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://icetubs.com/de/landing/contrast-therapy-ritual"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://icetubs.com/es/landing/contrast-therapy-ritual"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://icetubs.com/fr/landing/contrast-therapy-ritual"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://icetubs.com/pt/landing/contrast-therapy-ritual"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://icetubs.com/landing/contrast-therapy-ritual"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://icetubs.com/landing/contrast-therapy-ritual"/>
   </url>
   <url>
     <loc>https://icetubs.com/pt/landing/join-the-cold</loc>
